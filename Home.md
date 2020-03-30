@@ -3,7 +3,7 @@
 >>> ##### Track your extravagant runs with exSTRAVAgant!
 
 
-# Design Documents - exSTRAVAgant
+# Design Documents
 - [ [MVP List](https://github.com/dhong89/exSTRAVAgant/wiki/MVP-List) ]
 - [ [Database Schema](https://github.com/dhong89/exSTRAVAgant/wiki/Database-Schema) ]
 - [ Sample State ]
