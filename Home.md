@@ -1,4 +1,4 @@
-# **Welcome to the exSTRAVAgant wiki!**
+# **Welcome to exSTRAVAgant!**
 
 >>> ##### Track your extravagant runs with exSTRAVAgant!
 
