@@ -1,0 +1,20 @@
+1. **Hosting on Heroku (04/06/2020 1 day)**
+
+2. **Account create, login and demo login**
+	- Users can Sign up, log in and log out of the application.
+	- Users are restricted access unless they are logged in to the application. (i.e-  creating new 		routes)
+	- Users can use the demo login to test out the site. 
+
+3. **Route**s
+	- Once logged in, user can create and view all the routes the user had previously saved.
+	- Routes can be created through the use of an interactive map.
+
+
+4. **Workouts**
+	-Users can view all their workouts which are displayed by weeks. 
+	- The user’s weekly progress data will be shown as a summary.
+	- Once logged in, the user’s homepage will display the user’s last five workouts. 
+
+5. **Production README**
+
+ 
