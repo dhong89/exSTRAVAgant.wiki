@@ -4,7 +4,7 @@
 
 
 # Design Documents - exSTRAVAgant
-- [ [MPV List](https://github.com/dhong89/exSTRAVAgant/wiki/MVP-List) ]
+- [ [MVP List](https://github.com/dhong89/exSTRAVAgant/wiki/MVP-List) ]
 - [ [Database Schema](https://github.com/dhong89/exSTRAVAgant/wiki/Database-Schema) ]
 - [ Sample State ]
 - [ Frontend Routes ]
