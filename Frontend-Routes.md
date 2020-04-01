@@ -1,3 +1,6 @@
+# FRONTEND ROUTES
+
+### COMPONENTS:
 * Root
 
    * App
@@ -5,9 +8,10 @@
      *    (main component)
      *    Footer
 
+***
 
-The following, defined in App, routes will render components between the NavBar and the Footer.
 
+### ROUTES:
 * /
   * Splash
 * /login
