@@ -7,16 +7,18 @@
 
 3. **Route**s ( 2 Days)
 	- Once logged in, user can create and view all the routes the user had previously saved.
-	- Routes can be created through the use of an interactive map.
+	- Routes can be created through the use of an interactive map using Google Maps API (Directions and Static Map API).
 
 
-4. **Workouts** ( 2 Days)
-	- Users can view all their workouts which are displayed by weeks. 
-	- The user’s weekly progress data will be shown as a summary.
-	- Once logged in, the user’s homepage will display the user’s last five workouts. 
-
+4. ** Saving Workouts** ( 2 Days)
+	- Users can create manual workouts. 
+	- Users can view individual workouts.
+	- Users can update workouts.
+        - Users can delete workouts.
+ 
 5. **Workout Feed** ( 2 Days)
-	- Users can view an individual workouts.
+	- Users can view a list of workouts.
+        - Users can views additional details of a workout by clicking on a workout from the list provided.
 
 6. **Workout Stats and Totals** ( 1 Day)
 	- Users can view their stats for each workout which include, distance and elevation.
