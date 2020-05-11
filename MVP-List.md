@@ -11,10 +11,17 @@
 
 
 4. **Workouts**
-	-Users can view all their workouts which are displayed by weeks. 
+	- Users can view all their workouts which are displayed by weeks. 
 	- The user’s weekly progress data will be shown as a summary.
 	- Once logged in, the user’s homepage will display the user’s last five workouts. 
 
-5. **Production README**
+5. **Workout Feed**
+	- Users can view an individual workouts.
+
+6. **Workout Stats and Totals**
+	- Users can view their stats for each workout which include, distance and elevation.
+ 
+
+7. **Production README**
 
  
