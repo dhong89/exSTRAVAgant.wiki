@@ -3,49 +3,66 @@
     users: {
       1: {
         id: 1,
-        username: "ladder_six",
-        email: "ladder_six@gmail.com
+        userName: "ladder_six",
+        firstName: "ladder",
+        latName: "six",
+        gender: "male",
+        location: "ny",
+        birthday: 04/11/1990,
+        email: "ladder_six@gmail.com"
       },
       2: {
         id: 2,
-        username: "the_roka",
-        email: "the_roka@gmail.com
+        userName: "the_roka",
+        firstName: "the",
+        latName: "roka",
+        gender: "female",
+        location: "ny",
+        birthday: 04/12/1990
+        email: "the_roka@gmail.com"
       },
     },
     routes: {
       0: {
         id: 0,
-        route_name: "Quick 3 miles",
-        pace: 10:12,
+        routeName: "Quick 3 miles",
+        estimatedMoveTime: 10:12,
+        transportation: "running",
         distance: 3.01,
-        elevation: null,
-        authorId: 2
+        elevation: 120,
+        athleteId: 2,
+        image_url: "www.google.com"
+
       },
       1: {
         id: 1,
         name: "10k Prep",
-        pace: 11:12,
+        estimatedMoveTime: 10:12,
+        transportation: "running",
         distance: 6.2,
         elevation: 410,
         authorId: 1
+        image_url: "www.google.com"
       }
     },
     workouts: {
       1: {
         id: 1
+        title: "my workout",
         date: 03-30-2020,
-        workout_name: Quick Jog,
         time: 00:20,
-        user_id: 1,
-        route_id: 0
+        sport: "running",
+        description:  "short walk",
+        userId: 1,
       },
       2: {
         id: 2
+        title: Marathon Prep,
         date: 02-22-2020,
-        workout_name: Marathon Prep,
         time: 00:56,
+        sport: "running",
+        description:  "short run",
         user_id: 2,
-        route_id: 1
       }
     }
   },
